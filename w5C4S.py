@@ -44,7 +44,7 @@ def main(): #Overall subroutine
         while guessed == False: #Main loop
             uinput = str(input("")).lower()
             attempts += 1
-            if uinput == toguess: #Check if correct sectio n
+            if uinput == toguess: #Check if correct section
                 guessed = True
                 print("You guessed it! Good job! It took you", attempts, "attempts")
                 break
