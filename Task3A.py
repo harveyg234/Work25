@@ -17,4 +17,7 @@ for word in userinput.split():
     else:
         dictionaryW[word] = 1
 
-print("\n\n",dictionaryW)
+print("\n",dictionaryW, "\n")
+
+for key, value in dictionaryW.items():
+    print(key.ljust(7), "*" * value)
